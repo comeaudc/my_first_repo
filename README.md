@@ -21,3 +21,4 @@
 
 ## Vocab:
 -   `commit` - to save a version, you can commit locally, push commit to git hub.
+-   `push` - to push commits to online repositoy
